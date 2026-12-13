@@ -1,0 +1,20 @@
+# Dipakai HANYA jika document root hosting tidak bisa diarahkan ke folder public/.
+# Semua permintaan diteruskan ke public/, sehingga .env dan file sumber tidak
+# dapat dibuka lewat browser. Setelah dipasang, WAJIB tes https://domain/.env
+# harus 404 (bukan menampilkan isi file).
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Lapisan pengaman tambahan bila mod_rewrite mati.
+<FilesMatch "^\.env|^composer\.(json|lock)$|^package(-lock)?\.json$|^artisan$|^phpunit\.xml$|\.(sql|md|log|key)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>

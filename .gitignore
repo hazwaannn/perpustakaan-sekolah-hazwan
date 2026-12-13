@@ -19,6 +19,8 @@
 /storage/*.key
 /storage/pail
 /vendor
+# Ekspor database berisi hash kata sandi pengguna; jangan ikut repo publik.
+/database/sql/*.sql
 Homestead.json
 Homestead.yaml
 Thumbs.db

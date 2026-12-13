@@ -67,6 +67,8 @@ Siswa tidak bisa mengelola katalog atau memverifikasi pengembalian. Petugas tida
    php artisan serve
    ```
 
+   `.env.example` disiapkan untuk hosting. Untuk pemakaian lokal, ubah dulu `APP_ENV=local`, `APP_DEBUG=true`, `APP_URL=http://localhost`, dan isi `DB_DATABASE`/`DB_USERNAME`/`DB_PASSWORD` sesuai MySQL lokal.
+
 4. Buka `http://127.0.0.1:8000`.
 
 > **Menambahkan peran siswa ke basis data yang sudah ada:** jalankan `php artisan migrate` lalu `php artisan db:seed --class=AkunSiswaSeeder`. Seeder ini hanya mengisi kata sandi anggota yang sudah ada dan menyiapkan satu contoh pengajuan pengembalian; tidak menghapus data. Untuk instalasi baru, `migrate:fresh --seed` sudah mencakup semuanya.
@@ -211,6 +213,20 @@ Hasil terakhir: **26 pengujian lulus (174 assertions)**, mencakup:
 | Petugas dapat menambah dan memperbarui cerita buku lewat form admin | Lulus |
 
 Rekap ketujuh skenario jobsheet dan keterangannya ada di [LAPORAN.md](LAPORAN.md).
+
+## Deploy ke Hosting
+
+Panduan lengkap ada di [DEPLOYMENT.md](DEPLOYMENT.md): memilih hosting, membuat database MySQL di cPanel, mengimpor `database/sql/perpustakaan-sekolah-hazwan.sql`, mengunggah proyek, mengisi `.env`, `storage:link`, domain, dan SSL.
+
+Ringkasnya:
+
+1. Siapkan paket: `composer install --no-dev --optimize-autoloader`, `npm ci`, `npm run build`.
+2. Buat database + user di cPanel, lalu impor file SQL lewat phpMyAdmin.
+3. Unggah proyek, arahkan document root ke `public/`, dan isi `.env` dengan kredensial hosting.
+4. Jalankan `php artisan key:generate`, `php artisan storage:link`, dan `php artisan optimize`.
+5. Aktifkan SSL, lalu uji `https://domain/.env` harus 404.
+
+Ekspor database dibuat dari data lokal (1 petugas, 6 kategori, 24 buku, 10 anggota, 11 peminjaman) dan sudah diuji impor ulang ke database kosong dengan jumlah baris serta checksum yang sama. File SQL sengaja tidak di-commit karena berisi hash kata sandi pengguna.
 
 ## Catatan Implementasi
 

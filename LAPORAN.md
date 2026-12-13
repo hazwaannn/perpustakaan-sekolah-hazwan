@@ -139,6 +139,8 @@ Berikut memakai **keterangan** sebagaimana diperbolehkan jobsheet (bukan tangkap
 | `npm run build` | Berhasil; Vite menghasilkan `public/build/manifest.json`, CSS Tailwind, dan JS aplikasi |
 | `php artisan migrate` | Berhasil menambah kolom `cerita` dan mengisi 24 buku lama tanpa menghapus data peminjaman |
 | `php artisan test` | **26 passed, 174 assertions** |
+| Ekspor database (`mysqldump`) | `database/sql/perpustakaan-sekolah-hazwan.sql` (31,6 KB) berisi 13 tabel, 6 tabel data, dan 3 foreign key; tidak memuat kredensial database |
+| Impor ulang file SQL ke database kosong | Berhasil tanpa error; jumlah baris (1 petugas, 6 kategori, 24 buku, 10 anggota, 11 peminjaman, 10 migration) dan checksum keenam tabel identik dengan database lokal |
 | Render halaman publik, kedua halaman login, halaman register siswa, panel petugas, dan panel siswa | Status 200, tanpa marker `Whoops`, `ParseError`, atau `ErrorException` |
 | Console browser | Tidak ada error JavaScript |
 | Identitas & logo sekolah | Nama sekolah, akreditasi, dan alamat tampil di header/footer/auth; `logo-sekolah.jpg` terdeteksi di katalog, login, register siswa, sidebar/topbar panel, dan kop laporan cetak, tanpa overflow |
