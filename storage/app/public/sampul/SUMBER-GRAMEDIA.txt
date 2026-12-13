@@ -1,0 +1,26 @@
+Sampul buku bersumber dari Gramedia (ebooks.gramedia.com / gramedia.com).
+
+B001: https://ebooks.gramedia.com/ebook-covers/63648/image_highres/BLK_MUSKX2021157472.jpg
+B002: https://ebooks.gramedia.com/ebook-covers/63649/image_highres/BLK_MUSKX2021691103.jpg
+B003: https://ebooks.gramedia.com/ebook-covers/63656/image_highres/BLK_MUSKX202172985.jpg
+B004: https://ebooks.gramedia.com/ebook-covers/101496/image_highres/BLK_BSMSK1111745207045490.jpg
+B005: https://ebooks.gramedia.com/ebook-covers/93821/image_highres/BLK_KKXKM1721646208539.jpg
+B006: https://ebooks.gramedia.com/ebook-covers/94765/image_highres/BLK_LFSK1S11723537622702.jpg
+B007: https://ebooks.gramedia.com/ebook-covers/94760/image_highres/BLK_LBSK1S11723532217180.jpg
+B008: https://ebooks.gramedia.com/ebook-covers/94744/image_highres/BLK_LBISK1S11723532193943.jpg
+B009: https://ebooks.gramedia.com/ebook-covers/94751/image_highres/BLK_LBISK1S21723532204221.jpg
+B010: https://ebooks.gramedia.com/ebook-covers/94783/image_highres/BLK_LSK1S1MB1723537646495.jpg
+B011: https://ebooks.gramedia.com/ebook-covers/52776/image_highres/ID_RMLS2020MTH06MMA.jpg
+B012: https://ebooks.gramedia.com/ebook-covers/65842/image_highres/BLK_PKKPKFUSKKFKKKXDXR2021536666.jpg
+B013: https://image.gramedia.net/rs:fit:600:0/plain/https://cdn.gramedia.com/uploads/items/img212.jpg
+B014: https://ebooks.gramedia.com/ebook-covers/109389/image_highres/BLK_N5M21772682030034.jpg
+B015: https://image.gramedia.net/rs:fit:600:0/plain/https://cdn.gramedia.com/uploads/items/WhatsApp_Image_2019-08-14_at_15.08.57.jpeg
+B016: https://image.gramedia.net/rs:fit:600:0/plain/https://cdn.gramedia.com/uploads/items/9786020633176_.Atomic_Habit.jpg
+B017: https://image.gramedia.net/rs:fit:600:0/plain/https://cdn.gramedia.com/uploads/items/img20220905_11493451.jpg
+B018: https://image.gramedia.net/rs:fit:600:0/plain/https://cdn.gramedia.com/uploads/items/9786239554552.jpg
+B019: https://image.gramedia.net/rs:fit:600:0/plain/https://cdn.gramedia.com/uploads/items/9786024246945_Laut-Bercerita.png
+B020: https://ebooks.gramedia.com/ebook-covers/38932/general_small_covers/ID_KPB2017MTH07YSPJBTJO_S.jpg
+B021: https://ebooks.gramedia.com/ebook-covers/83235/image_highres/BLK_KTDKNSPPRGGDSK1678848007437.jpg
+B022: https://image.gramedia.net/rs:fit:600:0/plain/https://cdn.gramedia.com/uploads/items/9789795927495.jpg
+B023: https://ebooks.gramedia.com/ebook-covers/64001/image_highres/BLK_UDRAIDPKDPNBPDU42021493728.jpg
+B024: https://ebooks.gramedia.com/ebook-covers/96185/image_highres/BLK_KKPBIKM1728526843198.jpg
