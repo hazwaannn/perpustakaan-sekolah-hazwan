@@ -17,15 +17,31 @@ Panduan ini memindahkan proyek Laravel **Perpustakaan SMK Tamansiswa 2 Jakarta**
 | Aset | Tailwind/Vite (`public/build`, di-gitignore) dan 24 sampul JPG di `storage/app/public/sampul` |
 | Berkas sensitif | `.env` tidak masuk Git; `.gitignore` sudah menutup `.env`, `vendor/`, `node_modules/`, `public/build/` |
 
-Kesimpulan: kode sudah siap deploy. Yang perlu diganti saat pindah hanyalah isi `.env` di hosting dan pemasangan aset build.
+Kesimpulan: kode sudah siap dipindah. Tidak ada host database yang ditulis mati di kode; semua nilai `DB_*` dibaca dari `.env`, sehingga bisa diarahkan ke `localhost`, IP, atau hostname dari penyedia hosting tanpa mengubah file PHP. Yang perlu diganti saat pindah hanyalah isi `.env` di hosting dan pemasangan aset build.
 
 ## 2. Yang harus disediakan hosting
 
 - PHP **8.2 atau lebih baru** (8.3 juga boleh), dengan ekstensi `pdo_mysql`, `mbstring`, `openssl`, `fileinfo`, `ctype`, `tokenizer`, `xml`, `curl`, `zip`. Ekstensi `gd` tidak wajib karena sampul hanya disimpan apa adanya.
-- MySQL 8 atau MariaDB 10.4+.
+- MySQL 8 atau MariaDB 10.4+. **Bukan** SQLite/PostgreSQL, karena proyek ini memakai MySQL.
 - Ruang disk minimal 1 GB (proyek + `vendor` sekitar 65 MB).
 - Akses cPanel: File Manager, MySQL Databases, phpMyAdmin, dan sebaiknya **Terminal**.
 - Domain yang sudah diarahkan ke hosting (NS/DNS). Untuk domain `sch.id` perlu surat keterangan sekolah saat pembelian.
+
+### Kalau memakai hosting gratis
+
+Hosting gratis bisa dipakai untuk demo, tetapi tidak semuanya cocok. Sebelum mendaftar, pastikan:
+
+- [ ] PHP 8.2+ bisa dipilih (banyak free host masih 7.4/8.1 → Laravel 12 tidak jalan).
+- [ ] Tersedia **MySQL** + phpMyAdmin, bukan hanya SQLite.
+- [ ] Memakai Apache/LiteSpeed yang membaca `.htaccess` (bukan static host).
+- [ ] Document root bisa diarahkan ke `public/`, **atau** `.htaccess` root diizinkan.
+- [ ] Ada Terminal/SSH, atau setidaknya symlink bisa dibuat (untuk `storage:link`).
+- [ ] Tidak ada paksaan iklan/redirect yang menyisipkan skrip ke halaman login.
+- [ ] Batas inode/disk cukup untuk `vendor/` (± 65 MB) dan `public/build`.
+
+Hindari **GitHub Pages, Netlify, Vercel, dan Cloudflare Pages** untuk proyek ini: layanan tersebut menyajikan file statis dan tidak menjalankan PHP/MySQL. Proyek ini juga tidak boleh dihubungkan ke GitHub Pages.
+
+Keterbatasan umum free host: situs bisa “tidur” saat tidak ada pengunjung, resource dibatasi, dan backup tidak otomatis. Untuk perpustakaan sekolah yang dipakai harian, hosting berbayar murah lebih aman. Panduan ini tetap sama untuk keduanya.
 
 ## 3. Menyiapkan paket deploy dari laptop
 
